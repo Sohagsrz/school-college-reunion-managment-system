@@ -1,58 +1,74 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🎓 Centenary Reunion 2026 - Dakshin Sripur Kushulia Higher Secondary School
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A comprehensive, high-performance web application built to manage the hundred-year celebration of Dakshin Sripur Kushulia Higher Secondary School. This platform handles everything from alumni registration to digital memory sharing.
 
-## About Laravel
+## 🚀 Key Features
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+### 📝 Strategic Registration System
+- **Alumni Onboarding**: Seamless registration form for students and their families.
+- **Payment Verification**: Manual verification system for bKash, Nagad, and Rocket payments with Sender Number tracking.
+- **ID Card Generation**: Automatic generation of premium "Centenary Reunion" ID cards after registration.
+- **Status Tracking**: Real-time status checking for pending, verified, or rejected registrations.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 🏢 Robust Admin Panel (FilamentPHP)
+- **Dashboard**: Overview of total verified participants and registration counts.
+- **Participant Management**: Inline status updates, detailed views, and active/inactive toggles.
+- **Site Settings**: Dynamic control over event dates, registration status, payment numbers, and bank details.
+- **Memories & Helpline**: Centralized management for alumni stories and support contacts.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 🖼️ Interactive Experiences
+- **Photo Frame Generator**: Pure HTML/CSS-based circular frame tool for social media. Users can upload, drag, zoom, and download branded profile pictures.
+- **Digital Memories**: A dedicated space for alumni to share their school stories and photos.
+- **Live Countdown**: Dynamic countdown to the reunion event based on admin-defined dates.
 
-## Learning Laravel
+### 📱 Premium UX/UI
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop.
+- **Notice Bar**: Global marquee for urgent announcements.
+- **Modern Aesthetics**: Curated color palettes (Centenary Green & Gold), smooth transitions, and premium typography (Hind Siliguri).
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🛠️ Technology Stack
+- **Framework**: Laravel 11.x
+- **Admin Engine**: FilamentPHP v3
+- **Styling**: Vanilla CSS (Modern CSS3 variables & Flexbox/Grid)
+- **Database**: MySQL/MariaDB
+- **Rendering**: html2canvas (for ID cards and Photo Frames)
+- **Icons**: FontAwesome 6.4
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 📦 Installation & Setup
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+1. **Clone the repository**:
+   ```bash
+   git clone <repository-url>
+   cd reunion
+   ```
 
-## Agentic Development
+2. **Install dependencies**:
+   ```bash
+   composer install
+   npm install
+   ```
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+3. **Configure Environment**:
+   ```bash
+   cp .env.example .env
+   # Update DB_DATABASE, DB_USERNAME, DB_PASSWORD
+   ```
 
-```bash
-composer require laravel/boost --dev
+4. **Initialize Database**:
+   ```bash
+   php artisan key:generate
+   php artisan migrate --seed
+   ```
 
-php artisan boost:install
-```
+5. **Start the Application**:
+   ```bash
+   php artisan serve
+   # In another terminal
+   npm run dev
+   ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+## 👨‍💻 Development
+This project follows standard Laravel 11 conventions. Custom styles are centralized in `resources/views/layouts/app.blade.php` and page-specific `@section('styles')` blocks for maximum performance without heavy CSS frameworks.
 
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+*Developed with ❤️ for the Centenary Celebration of Dakshin Sripur Kushulia Higher Secondary School.*
