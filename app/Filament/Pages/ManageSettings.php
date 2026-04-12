@@ -7,6 +7,7 @@ use Filament\Schemas\Components\Section;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\DateTimePicker;
+use Filament\Forms\Components\FileUpload;
 use Filament\Schemas\Schema;
 use Filament\Pages\Page;
 use Filament\Actions\Action;
@@ -44,6 +45,8 @@ class ManageSettings extends Page
             'notice_content'     => Setting::get('notice_content', 'পুনর্মিলনী ২০২৬ এর রেজিস্ট্রেশন চলছে!'),
             'notice_cta_text'    => Setting::get('notice_cta_text', 'রেজিস্ট্রেশন করুন'),
             'notice_cta_link'    => Setting::get('notice_cta_link', '/register'),
+            'school_image'       => Setting::get('school_image'),
+            'hero_image'         => Setting::get('hero_image'),
         ]);
     }
 
@@ -67,6 +70,22 @@ class ManageSettings extends Page
                         TextInput::make('event_date_text')
                             ->label('Reunion Date Display Text (e.g. ঈদুল ফিতরের তৃতীয় দিন)')
                             ->required(),
+                    ]),
+
+                Section::make('Home Page Media')
+                    ->schema([
+                        FileUpload::make('school_image')
+                            ->label('Our School Section Image')
+                            ->image()
+                            ->disk('public')
+                            ->directory('settings')
+                            ->visibility('public'),
+                        FileUpload::make('hero_image')
+                            ->label('Hero Section Background Image')
+                            ->image()
+                            ->disk('public')
+                            ->directory('settings')
+                            ->visibility('public'),
                     ]),
 
                 Section::make('Mobile Banking Numbers')

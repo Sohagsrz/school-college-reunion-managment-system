@@ -5,7 +5,7 @@
 @section('styles')
     <style>
         .hero-section {
-            background: linear-gradient(rgba(11, 93, 59, 0.85), rgba(11, 93, 59, 0.85)), url('{{ asset('images/myschool.jpg') }}');
+            background: linear-gradient(rgba(11, 93, 59, 0.85), rgba(11, 93, 59, 0.85)), url('{{ $heroImage }}');
             background-size: cover;
             background-position: center;
             min-height: 550px;
@@ -214,8 +214,8 @@
                     </div>
                 </div>
                 <div class="col-md-5">
-                    <img src="{{ asset('images/myschool.jpg') }}" alt="School Photo"
-                        style="width:100%; border-radius: 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.12);">
+                    <img src="{{ $schoolImage }}" alt="School Photo"
+                        style="width:100%; height: 350px; object-fit: cover; border-radius: 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.12);">
                 </div>
             </div>
 

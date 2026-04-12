@@ -26,7 +26,10 @@ class HomeController extends Controller
             'cta_text' => Setting::get('notice_cta_text', 'আরও জানুন'),
             'cta_link' => Setting::get('notice_cta_link', '#'),
         ];
+        
+        $schoolImage = Setting::get('school_image') ? asset('storage/' . Setting::get('school_image')) : asset('images/myschool.jpg');
+        $heroImage = Setting::get('hero_image') ? asset('storage/' . Setting::get('hero_image')) : asset('images/myschool.jpg');
 
-        return view('pages.home', compact('total_verified', 'total_registrations', 'registrationOpen', 'eventDate', 'eventDateText', 'showNotice', 'notice'));
+        return view('pages.home', compact('total_verified', 'total_registrations', 'registrationOpen', 'eventDate', 'eventDateText', 'showNotice', 'notice', 'schoolImage', 'heroImage'));
     }
 }
