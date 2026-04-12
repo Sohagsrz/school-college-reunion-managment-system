@@ -84,7 +84,7 @@
 @section('content')
     <div class="page-header">
         <h1>পুনর্মিলনী অনুষ্ঠান সংক্রান্ত তথ্য</h1>
-        <p>দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয় — শতবর্ষ উদযাপন</p>
+        <p>দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক বিদ্যালয় — শতবর্ষ উদযাপন</p>
     </div>
 
     <section class="reunion-section">
@@ -92,15 +92,19 @@
             <div class="content-box">
                 <div class="reunion-header">
                     <h1>শতবর্ষ পুনর্মিলনী ২০২৬</h1>
-                    <h2>দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</h2>
+                    <h2>দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</h2>
                 </div>
 
                 <div style="max-width: 800px; margin: 0 auto;">
-                    <h3 style="text-align: center; text-decoration: underline; margin-bottom: 30px;"><strong>অনুষ্ঠান সংক্রান্ত তথ্য</strong></h3>
+                    <h3 style="text-align: center; text-decoration: underline; margin-bottom: 30px;"><strong>অনুষ্ঠান
+                            সংক্রান্ত তথ্য</strong></h3>
 
-                    <div style="background: rgba(11,93,59,0.05); padding: 25px; border-radius: 12px; margin-bottom: 40px; border: 1px solid rgba(11,93,59,0.1); text-align: center;">
-                        <span style="font-size: 1.2rem; font-weight: 800; color: var(--primary);">📅 তারিখ: {{ $eventDateText }}</span><br>
-                        <span style="font-size: 1rem; color: #555;">📍 স্থান: দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয় মাঠ</span>
+                    <div
+                        style="background: rgba(11,93,59,0.05); padding: 25px; border-radius: 12px; margin-bottom: 40px; border: 1px solid rgba(11,93,59,0.1); text-align: center;">
+                        <span style="font-size: 1.2rem; font-weight: 800; color: var(--primary);">📅 তারিখ:
+                            {{ $eventDateText }}</span><br>
+                        <span style="font-size: 1rem; color: #555;">📍 স্থান: দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক
+                            বিদ্যালয় মাঠ</span>
                     </div>
 
                     <h4>💰 রেজিস্ট্রেশন ফি (Registration Fee)</h4>
@@ -146,8 +150,11 @@
                             </tr>
                         </tbody>
                     </table>
-                    <p style="text-align: right; font-weight: 700; color: var(--primary); font-size: 1.1rem; margin-bottom: 5px;">মোট কিট মূল্য: ৬০০ টাকা</p>
-                    <p style="text-align: right; font-size: 13px; color: #666;">বিশেষ দ্রষ্টব্য: প্রাক্তন শিক্ষার্থীদের জন্য উপহার সামগ্রীসহ ৬০০ টাকা এবং অন্যান্যদের জন্য ৫০০ টাকা নির্ধারণ করা হয়েছে।</p>
+                    <p
+                        style="text-align: right; font-weight: 700; color: var(--primary); font-size: 1.1rem; margin-bottom: 5px;">
+                        মোট কিট মূল্য: ৬০০ টাকা</p>
+                    <p style="text-align: right; font-size: 13px; color: #666;">বিশেষ দ্রষ্টব্য: প্রাক্তন শিক্ষার্থীদের জন্য
+                        উপহার সামগ্রীসহ ৬০০ টাকা এবং অন্যান্যদের জন্য ৫০০ টাকা নির্ধারণ করা হয়েছে।</p>
 
                     <hr style="margin: 40px 0;">
 

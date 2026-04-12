@@ -21,10 +21,12 @@
                 min-height: 400px;
                 padding: 40px 0;
             }
+
             .hero-content h1 {
                 font-size: 1.8rem;
                 padding: 0 10px;
             }
+
             .hero-content p {
                 font-size: 1.1rem;
             }
@@ -147,7 +149,7 @@
     <section class="hero-section">
         <div class="container">
             <div class="hero-content">
-                <h1>দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</h1>
+                <h1>দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</h1>
                 <p>শতবর্ষ পুনর্মিলনী — Reunion 2026</p>
                 <a href="{{ route('register.form') }}" class="btn btn-primary btn-lg">
                     <i class="fas fa-graduation-cap"></i> Registration for 2026 Reunion
@@ -155,6 +157,29 @@
             </div>
         </div>
     </section>
+    
+    @if($showNotice)
+    <section class="notice-section" style="background: #fff9e6; border-bottom: 1px solid #ffecb3; padding: 25px 0;">
+        <div class="container">
+            <div class="notice-wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+                <div style="display: flex; align-items: center; gap: 20px; flex: 1; min-width: 300px;">
+                    <div style="width: 60px; height: 60px; background: #ffc107; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; color: white; box-shadow: 0 4px 10px rgba(255,193,7,0.3);">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <div>
+                        <h4 style="margin: 0 0 5px; color: #856404; font-weight: 800; font-size: 20px;">{{ $notice['title'] }}</h4>
+                        <p style="margin: 0; color: #92700e; font-size: 16px; font-weight: 500;">{{ $notice['content'] }}</p>
+                    </div>
+                </div>
+                <div class="notice-cta">
+                    <a href="{{ $notice['cta_link'] }}" class="btn btn-primary btn-lg" style="background: #f59f00; border-color: #f59f00; border-radius: 50px; padding: 12px 35px; box-shadow: 0 5px 15px rgba(245,159,0,0.3);">
+                        {{ $notice['cta_text'] }}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    @endif
 
     <!-- Countdown -->
     <section class="countdown-section">
@@ -177,7 +202,7 @@
                     <div style="padding-right: 40px;">
                         <h2 class="section-title">আমাদের বিদ্যালয়</h2>
                         <p style="font-size: 18px; line-height: 1.8; color: #444; margin-bottom: 20px;">
-                            <strong>দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</strong> অঞ্চলের একটি ঐতিহ্যবাহী,
+                            <strong>দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</strong> অঞ্চলের একটি ঐতিহ্যবাহী,
                             সুনামধন্য ও গৌরবময় শিক্ষা প্রতিষ্ঠান। এই প্রতিষ্ঠানটি দীর্ঘ ১০০ বছর ধরে অগণিত মেধাবী শিক্ষার্থী
                             গড়ে তুলে সমাজ ও রাষ্ট্রের বিভিন্ন ক্ষেত্রে গুরুত্বপূর্ণ অবদান রেখে চলেছে।
                         </p>
@@ -221,33 +246,47 @@
     </section>
 
     <!-- Stats -->
-    <section class="stats-section" style="background: linear-gradient(135deg, var(--primary), var(--primary-light)); padding: 80px 0; position: relative; overflow: hidden;">
-        <div style="position: absolute; width: 300px; height: 300px; background: rgba(255,255,255,0.05); border-radius: 50%; top: -100px; right: -50px;"></div>
-        <div style="position: absolute; width: 200px; height: 200px; background: rgba(255,255,255,0.03); border-radius: 50%; bottom: -50px; left: -20px;"></div>
-        
+    <section class="stats-section"
+        style="background: linear-gradient(135deg, var(--primary), var(--primary-light)); padding: 80px 0; position: relative; overflow: hidden;">
+        <div
+            style="position: absolute; width: 300px; height: 300px; background: rgba(255,255,255,0.05); border-radius: 50%; top: -100px; right: -50px;">
+        </div>
+        <div
+            style="position: absolute; width: 200px; height: 200px; background: rgba(255,255,255,0.03); border-radius: 50%; bottom: -50px; left: -20px;">
+        </div>
+
         <div class="container">
-            <div class="stats-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+            <div class="stats-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
                 <!-- Card 1 -->
-                <div class="stat-card" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; padding: 40px; color: white; transition: transform 0.3s ease;">
-                    <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.2); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem;">
+                <div class="stat-card"
+                    style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; padding: 40px; color: white; transition: transform 0.3s ease;">
+                    <div
+                        style="width: 60px; height: 60px; background: rgba(255,255,255,0.2); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem;">
                         <i class="fas fa-check-circle"></i>
                     </div>
-                    <div style="font-size: 3.5rem; font-weight: 900; line-height: 1; margin-bottom: 10px;">{{ $total_verified }}</div>
+                    <div style="font-size: 3.5rem; font-weight: 900; line-height: 1; margin-bottom: 10px;">
+                        {{ $total_verified }}</div>
                     <div style="font-size: 1.1rem; font-weight: 500; opacity: 0.9;">যাচাইকৃত রেজিস্ট্রেশন</div>
                 </div>
 
                 <!-- Card 2 -->
-                <div class="stat-card" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; padding: 40px; color: white; transition: transform 0.3s ease;">
-                    <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.2); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem;">
+                <div class="stat-card"
+                    style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; padding: 40px; color: white; transition: transform 0.3s ease;">
+                    <div
+                        style="width: 60px; height: 60px; background: rgba(255,255,255,0.2); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem;">
                         <i class="fas fa-users"></i>
                     </div>
-                    <div style="font-size: 3.5rem; font-weight: 900; line-height: 1; margin-bottom: 10px;">{{ $total_registrations }}</div>
+                    <div style="font-size: 3.5rem; font-weight: 900; line-height: 1; margin-bottom: 10px;">
+                        {{ $total_registrations }}</div>
                     <div style="font-size: 1.1rem; font-weight: 500; opacity: 0.9;">মোট আবেদনকারী</div>
                 </div>
 
                 <!-- Card 3 -->
-                <div class="stat-card" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; padding: 40px; color: white; transition: transform 0.3s ease;">
-                    <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.2); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem;">
+                <div class="stat-card"
+                    style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; padding: 40px; color: white; transition: transform 0.3s ease;">
+                    <div
+                        style="width: 60px; height: 60px; background: rgba(255,255,255,0.2); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem;">
                         <i class="fas fa-history"></i>
                     </div>
                     <div style="font-size: 3.5rem; font-weight: 900; line-height: 1; margin-bottom: 10px;">১০০</div>

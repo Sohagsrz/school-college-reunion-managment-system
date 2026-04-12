@@ -39,6 +39,11 @@ class ManageSettings extends Page
             'bank_account_no'    => Setting::get('bank_account_no', '20507770232860116'),
             'bank_account_type'  => Setting::get('bank_account_type', 'Islami Bank Bangladesh PLC'),
             'bank_branch'        => Setting::get('bank_branch', '186-Kaligonj Br Satkhira (JIRONGACHA BAZAR)'),
+            'show_notice'        => Setting::get('show_notice', 'no'),
+            'notice_title'       => Setting::get('notice_title', 'বিশেষ ঘোষণা'),
+            'notice_content'     => Setting::get('notice_content', 'পুনর্মিলনী ২০২৬ এর রেজিস্ট্রেশন চলছে!'),
+            'notice_cta_text'    => Setting::get('notice_cta_text', 'রেজিস্ট্রেশন করুন'),
+            'notice_cta_link'    => Setting::get('notice_cta_link', '/register'),
         ]);
     }
 
@@ -87,6 +92,27 @@ class ManageSettings extends Page
                             ->label('Account Number'),
                         TextInput::make('bank_branch')
                             ->label('Branch / Area Information'),
+                    ]),
+
+                Section::make('Notice Section (Home Page)')
+                    ->columns(2)
+                    ->schema([
+                        Select::make('show_notice')
+                            ->label('Show Notice?')
+                            ->options([
+                                'yes' => 'Show',
+                                'no'  => 'Hide',
+                            ])
+                            ->required(),
+                        TextInput::make('notice_title')
+                            ->label('Notice Title'),
+                        \Filament\Forms\Components\Textarea::make('notice_content')
+                            ->label('Notice Content')
+                            ->columnSpanFull(),
+                        TextInput::make('notice_cta_text')
+                            ->label('CTA Button Text'),
+                        TextInput::make('notice_cta_link')
+                            ->label('CTA Button Link (URL)'),
                     ]),
             ])
             ->statePath('data');

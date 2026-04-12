@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'শতবর্ষ পুনর্মিলনী ২০২৬') | দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</title>
-    <meta name="description" content="@yield('meta_description', 'দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয় শতবর্ষ পুনর্মিলনী ২০২৬। রেজিস্ট্রেশন ও পুনর্মিলনীর তথ্য।')">
+    <title>@yield('title', 'শতবর্ষ পুনর্মিলনী ২০২৬') | দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</title>
+    <meta name="description" content="@yield('meta_description', 'দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক বিদ্যালয় শতবর্ষ পুনর্মিলনী ২০২৬। রেজিস্ট্রেশন ও পুনর্মিলনীর তথ্য।')">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -355,7 +355,7 @@
             <a href="{{ route('home') }}" class="navbar-brand">
                 <img src="{{ asset('images/logo.jpg') }}" alt="স্কুল লোগো" class="navbar-logo">
                 <div class="navbar-title">
-                    <span class="school">দক্ষিণ শ্রীপুর কুশুলিয়া উ.মা.বি.</span>
+                    <span class="school">দক্ষিণ শ্রীপুর কুশলিয়া উ.মা.বি.</span>
                     <span class="tagline">শতবর্ষ পুনর্মিলনী ২০২৬</span>
                 </div>
             </a>
@@ -394,7 +394,7 @@
                 </ul>
             </div>
             <p>© 2026 All rights Reserved. Developed by <a href="https://zilaseba.com/" target="_blank" style="color: white; text-decoration: underline;">ZIla Seba</a></p>
-            <p style="margin-top:6px; opacity:0.6; font-size:12px;">দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয় — শতবর্ষ পুনর্মিলনী কমিটি</p>
+            <p style="margin-top:6px; opacity:0.6; font-size:12px;">দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক বিদ্যালয় — শতবর্ষ পুনর্মিলনী কমিটি</p>
         </div>
     </footer>
 
