@@ -2,7 +2,6 @@
 
 @section('title', 'রেজিস্ট্রেশন সফল')
 
-
 @section('styles')
     <style>
         .success-wrap {
