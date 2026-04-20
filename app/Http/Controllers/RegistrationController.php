@@ -16,7 +16,10 @@ class RegistrationController extends Controller
             return redirect()->route('registration.ended');
         }
 
-        return view('pages.register');
+        $feeAlumni = Setting::get('fee_alumni', '600');
+        $feeOthers = Setting::get('fee_others', '500');
+
+        return view('pages.register', compact('feeAlumni', 'feeOthers'));
     }
 
     public function store(Request $request)

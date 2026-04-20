@@ -109,8 +109,8 @@
 
                     <h4>💰 রেজিস্ট্রেশন ফি (Registration Fee)</h4>
                     <ul style="margin-bottom: 20px; list-style: none; padding: 0;">
-                        <li>✅ <strong>প্রাক্তন শিক্ষার্থী:</strong> ৬০০ টাকা</li>
-                        <li>✅ <strong>পিতা-মাতা / স্ত্রী / সন্তান:</strong> ৫০০ টাকা</li>
+                        <li>✅ <strong>প্রাক্তন শিক্ষার্থী:</strong> {{ $feeAlumni }} টাকা</li>
+                        <li>✅ <strong>পিতা-মাতা / স্ত্রী / সন্তান:</strong> {{ $feeOthers }} টাকা</li>
                     </ul>
 
                     <h4 style="margin-top: 30px;">🎁 উপহার সামগ্রী (Registration Kits & Gifts)</h4>
@@ -152,9 +152,9 @@
                     </table>
                     <p
                         style="text-align: right; font-weight: 700; color: var(--primary); font-size: 1.1rem; margin-bottom: 5px;">
-                        মোট কিট মূল্য: ৬০০ টাকা</p>
+                        মোট কিট মূল্য: {{ $feeAlumni }} টাকা</p>
                     <p style="text-align: right; font-size: 13px; color: #666;">বিশেষ দ্রষ্টব্য: প্রাক্তন শিক্ষার্থীদের জন্য
-                        উপহার সামগ্রীসহ ৬০০ টাকা এবং অন্যান্যদের জন্য ৫০০ টাকা নির্ধারণ করা হয়েছে।</p>
+                        উপহার সামগ্রীসহ {{ $feeAlumni }} টাকা এবং অন্যান্যদের জন্য {{ $feeOthers }} টাকা নির্ধারণ করা হয়েছে।</p>
 
                     <hr style="margin: 40px 0;">
 

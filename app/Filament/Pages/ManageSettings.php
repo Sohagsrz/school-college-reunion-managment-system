@@ -47,6 +47,8 @@ class ManageSettings extends Page
             'notice_cta_link'    => Setting::get('notice_cta_link', '/register'),
             'school_image'       => Setting::get('school_image'),
             'hero_image'         => Setting::get('hero_image'),
+            'fee_alumni'         => Setting::get('fee_alumni', '600'),
+            'fee_others'         => Setting::get('fee_others', '500'),
         ]);
     }
 
@@ -69,6 +71,16 @@ class ManageSettings extends Page
                             ->required(),
                         TextInput::make('event_date_text')
                             ->label('Reunion Date Display Text (e.g. ঈদুল ফিতরের তৃতীয় দিন)')
+                            ->required(),
+                        TextInput::make('fee_alumni')
+                            ->label('Registration Fee (Alumni)')
+                            ->numeric()
+                            ->prefix('৳')
+                            ->required(),
+                        TextInput::make('fee_others')
+                            ->label('Registration Fee (Others/Family)')
+                            ->numeric()
+                            ->prefix('৳')
                             ->required(),
                     ]),
 

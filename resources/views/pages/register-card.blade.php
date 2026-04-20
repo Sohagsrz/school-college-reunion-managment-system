@@ -13,12 +13,12 @@
             min-height: 80vh;
         }
 
-        /* ID Card Styling */
+        /* Premium Registration Card */
         #reunion-card {
             background: white;
             border-radius: 24px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
-            padding: 40px 30px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+            padding: 30px;
             text-align: center;
             overflow: hidden;
             border: 1px solid #eef2f0;
@@ -27,7 +27,7 @@
             width: 100%;
             max-width: 450px;
             background: linear-gradient(to bottom, #ffffff, #f9fbf9);
-            margin-bottom: 30px;
+            margin-bottom: 24px;
         }
 
         #reunion-card::before {
@@ -36,97 +36,92 @@
             top: 0;
             left: 0;
             right: 0;
-            height: 12px;
-            background: linear-gradient(to right, var(--primary, #10b981), var(--primary-light, #34d399), var(--primary, #10b981));
+            height: 10px;
+            background: linear-gradient(to right, var(--primary), var(--primary-light), var(--primary));
         }
 
         .card-logo {
-            width: 80px;
-            height: 80px;
+            width: 90px;
+            height: 90px;
             margin-bottom: 12px;
         }
 
-        .card-header h3 {
-            font-size: 20px;
+        .card-top-bar h3 {
+            font-size: 24px;
             font-weight: 800;
             margin: 10px 0 2px;
-            color: #064e3b;
-            line-height: 1.3;
+            color: var(--primary);
+            line-height: 1.2;
         }
 
-        .card-header p {
-            font-size: 13px;
+        .card-top-bar p {
+            font-size: 14px;
             color: #666;
             font-weight: 700;
             margin-bottom: 25px;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
-
-        .card-photo-container {
-            position: relative;
-            display: inline-block;
-            margin-bottom: 20px;
+            letter-spacing: 1.5px;
         }
 
         .card-photo-img {
-            width: 150px;
-            height: 150px;
-            border-radius: 25px;
+            width: 140px;
+            height: 140px;
+            border-radius: 20px;
             object-fit: cover;
-            border: 5px solid #000;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            border: 4px solid #000;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            margin-bottom: 15px;
         }
 
         .card-photo-placeholder {
-            width: 150px;
-            height: 150px;
-            border-radius: 25px;
+            width: 140px;
+            height: 140px;
+            border-radius: 20px;
             background: #f0f4f2;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 4rem;
+            font-size: 3.5rem;
             color: #cbd5e0;
-            border: 5px solid #000;
+            margin: 0 auto 15px;
+            border: 4px solid #000;
         }
 
         .card-name {
-            font-size: 26px;
+            font-size: 24px;
             font-weight: 800;
             color: #111;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         .card-reg {
-            font-size: 14px;
+            font-size: 12px;
             color: #555;
             background: #eaeff0;
             display: inline-block;
-            padding: 5px 20px;
+            padding: 4px 15px;
             border-radius: 50px;
-            font-weight: 800;
-            margin-bottom: 30px;
+            font-weight: 700;
+            margin-bottom: 25px;
         }
 
         .info-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 12px;
-            margin-bottom: 0;
+            gap: 15px;
+            margin-bottom: 20px;
         }
 
         .info-item {
-            background: #fcfdfc;
-            padding: 12px 8px;
-            border-radius: 15px;
+            background: white;
+            padding: 12px;
+            border-radius: 12px;
             border: 1px solid #edf2f0;
             text-align: center;
         }
 
         .info-item span {
             display: block;
-            font-size: 9px;
+            font-size: 10px;
             color: #888;
             text-transform: uppercase;
             letter-spacing: 1px;
@@ -136,85 +131,45 @@
 
         .info-item strong {
             display: block;
-            font-size: 15px;
+            font-size: 14px;
             font-weight: 800;
             color: #000;
         }
 
-        .card-footer {
-            margin-top: 30px;
-            padding-top: 20px;
-            border-top: 2px solid #f0f4f2;
-            position: relative;
-        }
-
-        .footer-tagline {
-            font-size: 14px;
-            font-weight: 800;
-            color: #10b981;
-            margin-bottom: 5px;
-        }
-
-        .footer-quote {
-            font-size: 11px;
-            color: #777;
-            font-style: italic;
-        }
-
-        .bg-badge {
-            position: absolute;
-            right: -10px;
-            bottom: -15px;
-            opacity: 0.08;
-            font-size: 90px;
-            font-weight: 900;
-            color: #10b981;
-            transform: rotate(-10deg);
-            pointer-events: none;
-            user-select: none;
-        }
-
-        .action-area {
+        .action-btns {
             display: flex;
-            gap: 15px;
-            margin-top: 10px;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
         }
 
         @media print {
-            .no-print {
-                display: none !important;
-            }
-            .card-page-wrap {
-                padding: 0;
-            }
-            #reunion-card {
-                box-shadow: none;
-                border: 1px solid #eee;
-                margin: 0;
-            }
+            .no-print { display: none !important; }
+            .card-page-wrap { padding: 0; }
+            #reunion-card { box-shadow: none; border: 1px solid #eee; margin: 0; }
         }
     </style>
 @endsection
 
 @section('content')
     <div class="card-page-wrap">
+        <!-- Registration Card -->
         <div id="reunion-card">
-            <div class="card-header">
+            <div class="card-top-bar">
                 <img src="{{ asset('images/logo.jpg') }}" alt="Logo" class="card-logo">
-                <h3>দক্ষিণ শ্রীপুর কুশলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</h3>
+                <h3>দক্ষিণ শ্রীপুর কুশুলিয়া উচ্চ মাধ্যমিক বিদ্যালয়</h3>
                 <p>শতবর্ষ পুনর্মিলনী • ২০২৬</p>
             </div>
 
-            <div class="card-photo-container">
-                @if($registration->photo_display_url)
-                    <img src="{{ $registration->photo_display_url }}" alt="Photo" class="card-photo-img">
-                @else
-                    <div class="card-photo-placeholder"><i class="fas fa-user"></i></div>
-                @endif
-            </div>
+            @if($registration->photo_display_url)
+                <img src="{{ $registration->photo_display_url }}" alt="Photo" class="card-photo-img">
+            @else
+                <div class="card-photo-placeholder"><i class="fas fa-user"></i></div>
+            @endif
 
             <div class="card-name">{{ $registration->name_bn ?: $registration->name }}</div>
-            <div class="card-reg">REG NO: {{ $registration->reg_no }}</div>
+            <div class="card-reg">ID: {{ $registration->reg_no }}</div>
 
             <div class="info-grid">
                 <div class="info-item">
@@ -222,35 +177,42 @@
                     <strong>{{ $registration->batch }}</strong>
                 </div>
                 <div class="info-item">
+                    <span>যোগ্যতা (QUALIFICATION)</span>
+                    <strong>{{ $registration->latest_qualification == 'School' ? 'স্কুল' : 'কলেজ' }}</strong>
+                </div>
+                <div class="info-item">
                     <span>রক্তের গ্রুপ (BLOOD)</span>
                     <strong>{{ $registration->blood_group }}</strong>
                 </div>
                 <div class="info-item">
-                    <span>টি-শার্ট সাইজ (T-SHIRT)</span>
+                    <span>সাইজ (T-SHIRT)</span>
                     <strong>{{ $registration->tshirt_size }}</strong>
-                </div>
-                <div class="info-item">
-                    <span>টাইপ (TYPE)</span>
-                    <strong>{{ $registration->registration_type == 'alumnus' ? 'প্রাক্তন শিক্ষার্থী' : 'অতিথি' }}</strong>
                 </div>
             </div>
 
-            <div class="card-footer">
-                <div class="footer-tagline">গৌরবের ১০০ বছর — পুনর্মিলনী ২০২৬</div>
-                <div class="footer-quote">"শিকড়ের সন্ধানে, স্মৃতির মোহনায়"</div>
-                <div class="bg-badge">100</div>
+            <!-- Decorative Footer -->
+            <div style="margin-top: 25px; padding-top: 20px; border-top: 2px solid #f0f4f2; position: relative;">
+                <div style="font-size: 14px; font-weight: 800; color: var(--primary); margin-bottom: 5px;">গৌরবের ১০০
+                    বছর — পুনর্মিলনী ২০২৬</div>
+                <div style="font-size: 11px; color: #777; font-style: italic;">"স্মৃতির টানে ফিরি বারে বারে, শিকড়ের
+                    সন্ধানে"</div>
+
+                <!-- 100 Years Badge -->
+                <div
+                    style="position: absolute; right: -5px; bottom: -5px; opacity: 0.1; font-size: 80px; font-weight: 900; color: var(--primary); transform: rotate(-10deg); pointer-events: none; user-select: none;">
+                    100</div>
             </div>
         </div>
 
-        <div class="action-area no-print">
-            <button onclick="downloadCard()" class="btn btn-primary btn-lg" id="downloadBtn" style="padding: 12px 30px; border-radius: 50px;">
-                <i class="fas fa-download"></i> কার্ড ডাউনলোড
+        <div class="action-btns no-print">
+            <button onclick="downloadCard()" class="btn btn-primary" id="downloadBtn" style="border-radius: 50px; padding: 12px 30px;">
+                <i class="fas fa-download"></i> কার্ড ডাউনলোড করুন
             </button>
-            <button onclick="window.print()" class="btn btn-outline btn-lg" style="padding: 12px 30px; border-radius: 50px;">
+            <button onclick="window.print()" class="btn btn-outline" style="border-radius: 50px; padding: 12px 30px;">
                 <i class="fas fa-print"></i> প্রিন্ট করুন
             </button>
         </div>
-        
+
         <div class="no-print" style="margin-top: 25px;">
             <a href="{{ route('home') }}" style="color: #666; text-decoration: none; font-weight: 600;">
                 <i class="fas fa-arrow-left"></i> হোম পেজে ফিরুন
@@ -267,27 +229,20 @@
             const downloadBtn = document.getElementById('downloadBtn');
 
             downloadBtn.disabled = true;
-            downloadBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> প্রসেসিং হচ্ছে...';
+            downloadBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> প্রসেসিং...';
 
             html2canvas(card, {
                 scale: 3, 
                 backgroundColor: '#ffffff',
                 useCORS: true,
-                logging: false,
-                borderRadius: 24
+                logging: false
             }).then(canvas => {
                 const link = document.createElement('a');
                 link.download = 'Reunion-Card-{{ $registration->reg_no }}.png';
                 link.href = canvas.toDataURL('image/png', 1.0);
                 link.click();
-
                 downloadBtn.disabled = false;
-                downloadBtn.innerHTML = '<i class="fas fa-download"></i> কার্ড ডাউনলোড';
-            }).catch(err => {
-                console.error('Download failed:', err);
-                alert('কার্ড ডাউনলোড করতে সমস্যা হয়েছে। দয়া করে আবার চেষ্টা করুন।');
-                downloadBtn.disabled = false;
-                downloadBtn.innerHTML = '<i class="fas fa-download"></i> কার্ড ডাউনলোড';
+                downloadBtn.innerHTML = '<i class="fas fa-download"></i> কার্ড ডাউনলোড করুন';
             });
         }
     </script>

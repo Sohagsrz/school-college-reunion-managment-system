@@ -225,7 +225,7 @@
                     <h3>Reunion Information</h3>
                     <p>📅 তারিখ: {{ $eventDateText }}</p>
                     <p>📍 স্থান: বিদ্যালয় মাঠ প্রাঙ্গণ</p>
-                    <p>💰 রেজিস্ট্রেশন ফি: ৫০০-৬০০ টাকা (জনপ্রতি)</p>
+                    <p>💰 রেজিস্ট্রেশন ফি: {{ $feeOthers }}-{{ $feeAlumni }} টাকা (জনপ্রতি)</p>
                     <div style="margin-top: 20px;">
                         <a href="{{ route('reunion') }}" class="btn btn-primary">Read More</a>
                     </div>

@@ -320,12 +320,12 @@
                         <label class="type-option active" onclick="selectType('alumnus')">
                             <input type="radio" name="registration_type" value="alumnus" checked>
                             <span class="title">প্রাক্তন শিক্ষার্থী</span>
-                            <span class="price">৳৬০০ টাকা</span>
+                            <span class="price">৳{{ $feeAlumni }} টাকা</span>
                         </label>
                         <label class="type-option" onclick="selectType('other')">
                             <input type="radio" name="registration_type" value="other">
                             <span class="title">পিতা-মাতা/স্ত্রী/সন্তান</span>
-                            <span class="price">৳৫০০ টাকা</span>
+                            <span class="price">৳{{ $feeOthers }} টাকা</span>
                         </label>
                     </div>
 

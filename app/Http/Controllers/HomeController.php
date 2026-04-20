@@ -29,7 +29,10 @@ class HomeController extends Controller
         
         $schoolImage = Setting::get('school_image') ? asset('storage/' . Setting::get('school_image')) : asset('images/myschool.jpg');
         $heroImage = Setting::get('hero_image') ? asset('storage/' . Setting::get('hero_image')) : asset('images/myschool.jpg');
+        
+        $feeAlumni = Setting::get('fee_alumni', '600');
+        $feeOthers = Setting::get('fee_others', '500');
 
-        return view('pages.home', compact('total_verified', 'total_registrations', 'registrationOpen', 'eventDate', 'eventDateText', 'showNotice', 'notice', 'schoolImage', 'heroImage'));
+        return view('pages.home', compact('total_verified', 'total_registrations', 'registrationOpen', 'eventDate', 'eventDateText', 'showNotice', 'notice', 'schoolImage', 'heroImage', 'feeAlumni', 'feeOthers'));
     }
 }
